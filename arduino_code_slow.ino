@@ -13,7 +13,7 @@ int trigPin = 8;
 int echoPin = 7;
 
 // Motor speed (0–255)
-int motorSpeed = 120;   // <-- LOWER NUMBER = SLOWER
+int motorSpeed = 30;   // <-- LOWER NUMBER = SLOWER
 
 void setup() {
   pinMode(IN1, OUTPUT);
